@@ -1,0 +1,10 @@
+node_modules
+.git
+.env
+dist
+backend/__pycache__
+backend/**/__pycache__
+backend/*.sqlite3
+*.tar.gz
+*.zip
+.openai
